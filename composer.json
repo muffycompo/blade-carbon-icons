@@ -1,7 +1,12 @@
 {
     "name": "codeat3/blade-carbon-icons",
     "description": "A package to easily make use of Carbon Icons in your Laravel Blade views.",
-    "keywords": ["Blade", "carbon-icons", "icons", "Laravel"],
+    "keywords": [
+        "Blade",
+        "carbon-icons",
+        "icons",
+        "Laravel"
+    ],
     "homepage": "https://github.com/codeat3/blade-carbon-icons",
     "license": "MIT",
     "authors": [
@@ -17,7 +22,7 @@
     "require": {
         "php": "^7.4|^8.0",
         "blade-ui-kit/blade-icons": "^1.1",
-        "illuminate/support": "^8.0|^9.0|^10.0|^11.0|^12.0"
+        "illuminate/support": "^8.0|^9.0|^10.0|^11.0|^12.0|^13.0"
     },
     "require-dev": {
         "codeat3/blade-icon-generation-helpers": "^0.10",
@@ -38,7 +43,7 @@
     "extra": {
         "laravel": {
             "providers": [
-              "Codeat3\\BladeCarbonIcons\\BladeCarbonIconsServiceProvider"
+                "Codeat3\\BladeCarbonIcons\\BladeCarbonIconsServiceProvider"
             ]
         }
     },
